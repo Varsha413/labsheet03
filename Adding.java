@@ -14,6 +14,8 @@ public class Adding {
         int sum = num1 + num2;
 
         System.out.println("Sum = " + sum);
+        System.out.println("Successfull");
+
         System.out.println("completed");
         sc.close();
     }
