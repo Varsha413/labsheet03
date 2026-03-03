@@ -16,6 +16,7 @@ public class Adding {
         System.out.println("Sum = " + sum);
         System.out.println("Successfull");
 
+        System.out.println("completed");
         sc.close();
     }
 }
